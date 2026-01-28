@@ -18,7 +18,7 @@ A beginner-friendly Python mini calculator application with a menu-driven interf
 ## ▶ Run Online
 Click the link below to run this project directly in your browser:
 
-https://replit.com/github/AR040315/Mini-Calculator-App
+https://replit.com/@rajarchit14/Mini-Calculator-App
 
 ---
 
